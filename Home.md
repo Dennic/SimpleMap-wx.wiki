@@ -1,1 +1,5 @@
-Welcome to the SimpleMap-wx wiki!
+**这里是 SimpleMap-wx 的详细文档**
+
+> 正在建设中......
+> 
+> 我会在空余时间慢慢更新
